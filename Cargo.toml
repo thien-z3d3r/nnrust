@@ -1,0 +1,8 @@
+[package]
+name = "nnrust"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency neural network library and training demos written from scratch in Rust"
+
+[dependencies]
